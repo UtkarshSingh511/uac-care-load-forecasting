@@ -1,0 +1,269 @@
+{
+  "dataset_metadata": {
+    "raw_total_rows": 1170,
+    "blank_rows_dropped": 450,
+    "observed_days": 720,
+    "total_calendar_days": 1075,
+    "missing_days": 355,
+    "missing_pct": 33.02,
+    "start_date": "2023-01-12",
+    "end_date": "2025-12-21",
+    "missing_dow_counts": {
+      "Saturday": 154,
+      "Friday": 152,
+      "Sunday": 24,
+      "Monday": 8,
+      "Thursday": 7,
+      "Wednesday": 6,
+      "Tuesday": 4
+    },
+    "observed_dow_counts": {
+      "Tuesday": 149,
+      "Thursday": 147,
+      "Wednesday": 147,
+      "Monday": 145,
+      "Sunday": 130,
+      "Friday": 2
+    },
+    "missing_strategy": "interpolate"
+  },
+  "split_metadata": {
+    "train_start": "2023-01-12",
+    "train_end": "2025-05-20",
+    "test_start": "2025-05-21",
+    "test_end": "2025-12-21",
+    "train_days": 860,
+    "test_days": 215,
+    "num_origins": 27,
+    "evaluated_observed_points": 521
+  },
+  "decomposition_stats": {
+    "hhs_care": {
+      "trend_var_share_pct": 99.4,
+      "seasonal_var_share_pct": 0.06,
+      "resid_var_share_pct": 0.08,
+      "seasonal_amplitude": 542.44,
+      "residual_std": 81.12
+    },
+    "discharges": {
+      "trend_var_share_pct": 89.49,
+      "seasonal_var_share_pct": 6.21,
+      "resid_var_share_pct": 3.26,
+      "seasonal_amplitude": 185.61,
+      "residual_std": 23.69
+    },
+    "transfers": {
+      "trend_var_share_pct": 91.47,
+      "seasonal_var_share_pct": 2.05,
+      "resid_var_share_pct": 7.3,
+      "seasonal_amplitude": 127.9,
+      "residual_std": 26.28
+    },
+    "apprehended": {
+      "trend_var_share_pct": 81.89,
+      "seasonal_var_share_pct": 4.22,
+      "resid_var_share_pct": 12.92,
+      "seasonal_amplitude": 130.22,
+      "residual_std": 25.65
+    }
+  },
+  "yearly_stats": {
+    "2023": {
+      "apprehended_count": 230.0,
+      "apprehended_mean": 117.63,
+      "apprehended_std": 53.59,
+      "apprehended_min": 11.0,
+      "apprehended_max": 269.0,
+      "cbp_custody_count": 230.0,
+      "cbp_custody_mean": 200.47,
+      "cbp_custody_std": 85.88,
+      "cbp_custody_min": 13.0,
+      "cbp_custody_max": 412.0,
+      "transfers_count": 230.0,
+      "transfers_mean": 157.06,
+      "transfers_std": 59.52,
+      "transfers_min": 11.0,
+      "transfers_max": 286.0,
+      "hhs_care_count": 230.0,
+      "hhs_care_mean": 8646.07,
+      "hhs_care_std": 1588.59,
+      "hhs_care_min": 5679.0,
+      "hhs_care_max": 11516.0,
+      "discharges_count": 230.0,
+      "discharges_mean": 288.02,
+      "discharges_std": 80.04,
+      "discharges_min": 124.0,
+      "discharges_max": 505.0,
+      "net_pressure_count": 230.0,
+      "net_pressure_mean": -130.96,
+      "net_pressure_std": 93.51,
+      "net_pressure_min": -402.0,
+      "net_pressure_max": 93.0
+    },
+    "2024": {
+      "apprehended_count": 251.0,
+      "apprehended_mean": 148.07,
+      "apprehended_std": 50.38,
+      "apprehended_min": 29.0,
+      "apprehended_max": 333.0,
+      "cbp_custody_count": 251.0,
+      "cbp_custody_mean": 276.9,
+      "cbp_custody_std": 91.22,
+      "cbp_custody_min": 49.0,
+      "cbp_custody_max": 531.0,
+      "transfers_count": 251.0,
+      "transfers_mean": 209.37,
+      "transfers_std": 64.57,
+      "transfers_min": 11.0,
+      "transfers_max": 440.0,
+      "hhs_care_count": 251.0,
+      "hhs_care_mean": 7042.96,
+      "hhs_care_std": 1071.88,
+      "hhs_care_min": 5664.0,
+      "hhs_care_max": 10870.0,
+      "discharges_count": 251.0,
+      "discharges_mean": 205.93,
+      "discharges_std": 67.33,
+      "discharges_min": 92.0,
+      "discharges_max": 476.0,
+      "net_pressure_count": 251.0,
+      "net_pressure_mean": 3.44,
+      "net_pressure_std": 85.9,
+      "net_pressure_min": -465.0,
+      "net_pressure_max": 206.0
+    },
+    "2025": {
+      "apprehended_count": 239.0,
+      "apprehended_mean": 13.03,
+      "apprehended_std": 17.54,
+      "apprehended_min": 0.0,
+      "apprehended_max": 113.0,
+      "cbp_custody_count": 239.0,
+      "cbp_custody_mean": 32.91,
+      "cbp_custody_std": 24.02,
+      "cbp_custody_min": 7.0,
+      "cbp_custody_max": 196.0,
+      "transfers_count": 239.0,
+      "transfers_mean": 16.59,
+      "transfers_std": 23.74,
+      "transfers_min": 0.0,
+      "transfers_max": 168.0,
+      "hhs_care_count": 239.0,
+      "hhs_care_mean": 2542.84,
+      "hhs_care_std": 841.45,
+      "hhs_care_min": 1972.0,
+      "hhs_care_max": 6405.0,
+      "discharges_count": 239.0,
+      "discharges_mean": 28.95,
+      "discharges_std": 45.22,
+      "discharges_min": 0.0,
+      "discharges_max": 235.0,
+      "net_pressure_count": 239.0,
+      "net_pressure_mean": -12.36,
+      "net_pressure_std": 30.25,
+      "net_pressure_min": -171.0,
+      "net_pressure_max": 63.0
+    }
+  },
+  "correlation_matrix": {
+    "apprehended": {
+      "apprehended": 1.0,
+      "cbp_custody": 0.951,
+      "transfers": 0.888,
+      "hhs_care": 0.691,
+      "discharges": 0.628,
+      "net_pressure": 0.078
+    },
+    "cbp_custody": {
+      "apprehended": 0.951,
+      "cbp_custody": 1.0,
+      "transfers": 0.925,
+      "hhs_care": 0.664,
+      "discharges": 0.602,
+      "net_pressure": 0.15
+    },
+    "transfers": {
+      "apprehended": 0.888,
+      "cbp_custody": 0.925,
+      "transfers": 1.0,
+      "hhs_care": 0.714,
+      "discharges": 0.657,
+      "net_pressure": 0.153
+    },
+    "hhs_care": {
+      "apprehended": 0.691,
+      "cbp_custody": 0.664,
+      "transfers": 0.714,
+      "hhs_care": 1.0,
+      "discharges": 0.921,
+      "net_pressure": -0.483
+    },
+    "discharges": {
+      "apprehended": 0.628,
+      "cbp_custody": 0.602,
+      "transfers": 0.657,
+      "hhs_care": 0.921,
+      "discharges": 1.0,
+      "net_pressure": -0.644
+    },
+    "net_pressure": {
+      "apprehended": 0.078,
+      "cbp_custody": 0.15,
+      "transfers": 0.153,
+      "hhs_care": -0.483,
+      "discharges": -0.644,
+      "net_pressure": 1.0
+    }
+  },
+  "default_capacity_threshold": 2600.0,
+  "latest_observed": {
+    "date": "2025-12-21",
+    "hhs_care": 2484.0,
+    "discharges": 14.0,
+    "transfers": 11.0,
+    "cbp_custody": 18.0,
+    "apprehended": 6.0,
+    "net_pressure": -3.0,
+    "transfers_ma7": 9.86,
+    "discharges_ma7": 12.29
+  },
+  "breach_summaries_at_default": {
+    "Naive Persistence": {
+      "peak_breach_prob_pct": 25.1,
+      "mean_breach_prob_pct": 11.9,
+      "expected_breach_days": 0,
+      "peak_forecast": 2484.0
+    },
+    "Moving Average (7D)": {
+      "peak_breach_prob_pct": 25.3,
+      "mean_breach_prob_pct": 13.2,
+      "expected_breach_days": 0,
+      "peak_forecast": 2475.9
+    },
+    "ETS (Holt-Winters)": {
+      "peak_breach_prob_pct": 25.4,
+      "mean_breach_prob_pct": 11.0,
+      "expected_breach_days": 0,
+      "peak_forecast": 2499.6
+    },
+    "SARIMA": {
+      "peak_breach_prob_pct": 24.7,
+      "mean_breach_prob_pct": 9.6,
+      "expected_breach_days": 0,
+      "peak_forecast": 2506.9
+    },
+    "Random Forest": {
+      "peak_breach_prob_pct": 5.5,
+      "mean_breach_prob_pct": 2.2,
+      "expected_breach_days": 0,
+      "peak_forecast": 2485.6
+    },
+    "Gradient Boosting": {
+      "peak_breach_prob_pct": 14.5,
+      "mean_breach_prob_pct": 4.5,
+      "expected_breach_days": 0,
+      "peak_forecast": 2508.1
+    }
+  },
+  "elapsed_seconds": 249.21
+}

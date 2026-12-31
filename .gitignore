@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Video build & large media outputs (upload MP4s directly to YouTube/Google Drive)
+video_project/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.log
